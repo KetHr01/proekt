@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arôme bubble tea</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <h2>Arôme bubble tea</h2>
+            <div class="menu">
+                <a href="#home">Головна</a>
+                <a href="#menu">Меню</a>
+                <a href="#gallery">Галерея</a>
+                <a href="#booking">Бронювання</a>
+            </div>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <h1>Відчуй цей холодний напій bubble tea</h1>
+        <p>Затишок, натхнення та бездоганний сервіс</p>
+        <a href="#booking" class="btn">Забронювати місце</a>
+    </section>
+
+    <section class="about">
+        <h2>Про нас</h2>
+        <p>Ми робимо не простий bubble tea, а такий, що всім сподобається. У нас можна насолодитися смачними напоями, десертами та затишною атмосферою.</p>
+    </section>
+
+    <section class="small-about">
+        <h2>Хочеш? ⬇️</h2>
+    </section>
+
+    <main class="menu-container" id="menu">
+        <h1>Наше меню</h1>
+
+        <section class="menu-section">
+            <h2>Bubble tea</h2>
+            <ul class="menu-list">
+                <li class="menu-item"><span class="dish-name">bubble tea з бананом 🧋</span><span class="dots"></span><span class="dish-price">50 грн</span></li>
+                <li class="menu-item"><span class="dish-name">bubble tea з полуницею 🧋</span><span class="dots"></span><span class="dish-price">55 грн</span></li>
+                <li class="menu-item"><span class="dish-name">bubble tea секретне 🧋</span><span class="dots"></span><span class="dish-price">75 грн</span></li>
+                <li class="menu-item"><span class="dish-name">подвійне bubble tea 🧋</span><span class="dots"></span><span class="dish-price">105 грн</span></li>
+                <li class="menu-item"><span class="dish-name">bubble tea з черешнею 🧋</span><span class="dots"></span><span class="dish-price">55 грн</span></li>
+                <li class="menu-item"><span class="dish-name">онігірі з тунцом 🍙</span><span class="dots"></span><span class="dish-price">105 грн</span></li>
+                <li class="menu-item"><span class="dish-name">онігірі з лососем 🍙</span><span class="dots"></span><span class="dish-price">105 грн</span></li>
+                <li class="menu-item"><span class="dish-name">моті</span><span class="dots"></span><span class="dish-price">90 грн</span></li>
+                <li class="menu-item"><span class="dish-name">донати 🍩</span><span class="dots"></span><span class="dish-price">50 грн</span></li>
+            </ul>
+        </section>
+
+        <section class="menu-section">
+            <h2>Десерти</h2>
+            <ul class="menu-list">
+                <li class="menu-item"><span class="dish-name">моті шоколадне</span><span class="dots"></span><span class="dish-price">90 грн</span></li>
+                <li class="menu-item"><span class="dish-name">моті полуничне</span><span class="dots"></span><span class="dish-price">90 грн</span></li>
+                <li class="menu-item"><span class="dish-name">онігіри з тунцом 🍙</span><span class="dots"></span><span class="dish-price">105 грн</span></li>
+                <li class="menu-item"><span class="dish-name">онігіри з лососем 🍙</span><span class="dots"></span><span class="dish-price">105 грн</span></li>
+                <li class="menu-item"><span class="dish-name">латяо</span><span class="dots"></span><span class="dish-price">110 грн</span></li>
+                <li class="menu-item"><span class="dish-name">донати 🍩</span><span class="dots"></span><span class="dish-price">50 грн</span></li>
+            </ul>
+        </section>
+    </main>
+
+    <section class="gallery-container" id="gallery">
+        <h1>Атмосфера</h1>
+        <div class="gallery-grid">
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1521017432531-fbd92d768814?auto=format&fit=crop&w=900&q=80" alt="Інтер'єр">
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1558857563-b371033873b8?auto=format&fit=crop&w=900&q=80" alt="Bubble tea">
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1515823064-d6e0c04616a7?auto=format&fit=crop&w=900&q=80" alt="Події">
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80" alt="Десерти">
+            </div>
+        </div>
+    </section>
+
+    <section class="booking-section" id="booking">
+        <div class="booking-form-container">
+            <h2>Бронювання</h2>
+            <p class="form-description">Забронюй столик та насолоджуйся улюбленим bubble tea</p>
+
+            <form>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="name">Ім’я</label>
+                        <input type="text" id="name" placeholder="Введіть ім’я">
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Телефон</label>
+                        <input type="text" id="phone" placeholder="+380...">
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="date">Дата</label>
+                        <input type="date" id="date">
+                    </div>
+                    <div class="form-group">
+                        <label for="time">Час</label>
+                        <input type="time" id="time">
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="guests">Кількість гостей</label>
+                        <select id="guests">
+                            <option>1</option>
+                            <option>2</option>
+                            <option>3</option>
+                            <option>4</option>
+                            <option>5+</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="drink">Улюблений напій</label>
+                        <select id="drink">
+                            <option>Bubble tea з бананом</option>
+                            <option>Bubble tea з полуницею</option>
+                            <option>Bubble tea секретне</option>
+                            <option>Bubble tea з черешнею</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="comment">Побажання</label>
+                    <textarea id="comment" rows="4" placeholder="Наприклад: столик біля вікна"></textarea>
+                </div>
+
+                <button type="submit" class="btn-full">Забронювати</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 Arôme bubble tea</p>
+    </footer>
+
+</body>
+</html>
